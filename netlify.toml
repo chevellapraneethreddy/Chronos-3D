@@ -1,0 +1,16 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Route API requests to a 404 if no backend is deployed on Netlify.
+# This allows the frontend to fallback gracefully to local client-side memory
+# without running into JSON syntax errors from index.html redirection.
+[[redirects]]
+  from = "/api/*"
+  status = 404
+
+# Redirect all other paths to index.html for Single Page App (SPA) routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

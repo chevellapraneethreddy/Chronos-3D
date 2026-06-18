@@ -86,7 +86,6 @@ function TacticalHud({ color }) {
         position={[0, 0.3, 0.01]}
         fontSize={0.08}
         color={color}
-        font="https://fonts.gstatic.com/s/spacegrotesk/v15/V8mQoQDjQ14A2k18Uo97t92V2F6Zqg.woff"
       >
         ALT 842m
       </Text>
@@ -94,7 +93,6 @@ function TacticalHud({ color }) {
         position={[0, -0.3, 0.01]}
         fontSize={0.08}
         color={color}
-        font="https://fonts.gstatic.com/s/spacegrotesk/v15/V8mQoQDjQ14A2k18Uo97t92V2F6Zqg.woff"
       >
         SYS OK
       </Text>
